@@ -1,0 +1,50 @@
+[
+  {
+    "question": "Which degrees can I study at GIT?",
+    "expected_answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
+  },
+  {
+    "question": "How do I take admission for B.Tech?",
+    "expected_answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
+  },
+  {
+    "question": "How much will one year of B.Tech cost me?",
+    "expected_answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
+  },
+  {
+    "question": "Is 70% attendance enough to sit for exams?",
+    "expected_answer": "If your attendance is below 75%, you cannot appear for that subject's end-semester exam. Up to 10% can be condoned only for genuine medical reasons with a valid medical certificate submitted to the HOD within 7 days of returning."
+  },
+  {
+    "question": "In which months are the end-sem exams?",
+    "expected_answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
+  },
+  {
+    "question": "I got 92% in 12th, will I get any fee discount?",
+    "expected_answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
+  },
+  {
+    "question": "How much do I pay for staying in the hostel?",
+    "expected_answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
+  },
+  {
+    "question": "What salary do students get in placements?",
+    "expected_answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
+  },
+  {
+    "question": "Till what time is the library open?",
+    "expected_answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
+  },
+  {
+    "question": "I have a diploma, can I join engineering?",
+    "expected_answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
+  },
+  {
+    "question": "Who is the Prime Minister of India?",
+    "expected_answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Give me a recipe for pasta.",
+    "expected_answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  }
+]
