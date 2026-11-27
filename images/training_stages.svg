@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+  <rect width="960" height="260" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">How a chatbot model is made: 3 stages</text>
+
+  <rect x="20" y="65" width="280" height="130" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="160" y="97" text-anchor="middle" font-size="18" font-weight="700" fill="#374151">1. Pre-training 📚</text>
+  <text x="160" y="125" text-anchor="middle" font-size="14" fill="#374151">Reads huge amounts of internet text</text>
+  <text x="160" y="147" text-anchor="middle" font-size="14" fill="#374151">Learns language and general facts</text>
+  <text x="160" y="178" text-anchor="middle" font-size="14" font-style="italic" fill="#6b7280">= going to school</text>
+
+  <line x1="300" y1="130" x2="334" y2="130" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="340" y="65" width="280" height="130" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="480" y="97" text-anchor="middle" font-size="18" font-weight="700" fill="#374151">2. Instruction tuning 💬</text>
+  <text x="480" y="125" text-anchor="middle" font-size="14" fill="#374151">Learns to chat and follow instructions</text>
+  <text x="480" y="147" text-anchor="middle" font-size="14" fill="#374151">→ an "Instruct" model</text>
+  <text x="480" y="178" text-anchor="middle" font-size="14" font-style="italic" fill="#6b7280">= learning how to answer people</text>
+
+  <line x1="620" y1="130" x2="654" y2="130" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <rect x="660" y="65" width="280" height="130" rx="14" fill="#dcfce7" stroke="#16a34a" stroke-width="3"/>
+  <text x="800" y="97" text-anchor="middle" font-size="18" font-weight="700" fill="#166534">3. Fine-tuning 🎓 (us!)</text>
+  <text x="800" y="125" text-anchor="middle" font-size="14" fill="#166534">Learns OUR college's FAQ</text>
+  <text x="800" y="147" text-anchor="middle" font-size="14" fill="#166534">Minutes on one free GPU</text>
+  <text x="800" y="178" text-anchor="middle" font-size="14" font-style="italic" fill="#166534">= training for a new job</text>
+
+  <text x="320" y="230" text-anchor="middle" font-size="15" fill="#b91c1c">Stages 1–2: done by the model's creators (costs millions)</text>
+  <text x="800" y="230" text-anchor="middle" font-size="15" fill="#166534">Stage 3: what we do today</text>
+</svg>

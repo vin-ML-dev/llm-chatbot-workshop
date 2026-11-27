@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="a" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#374151"/></marker></defs>
+  <rect width="960" height="330" fill="#ffffff"/>
+  <text x="480" y="36" text-anchor="middle" font-size="24" font-weight="700" fill="#1f2937">Deployment: how a question reaches our model</text>
+
+  <!-- user -->
+  <rect x="20" y="90" width="190" height="100" rx="14" fill="#f3f4f6" stroke="#6b7280" stroke-width="2"/>
+  <text x="115" y="125" text-anchor="middle" font-size="18" font-weight="700" fill="#374151">🧑 User / app</text>
+  <text x="115" y="150" text-anchor="middle" font-size="13" fill="#374151">Python script, browser,</text>
+  <text x="115" y="168" text-anchor="middle" font-size="13" fill="#374151">Postman</text>
+
+  <!-- request / response arrows -->
+  <line x1="210" y1="118" x2="340" y2="118" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="275" y="108" text-anchor="middle" font-size="12" fill="#1e3a8a">{"question": "..."}</text>
+  <line x1="340" y1="164" x2="214" y2="164" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+  <text x="275" y="184" text-anchor="middle" font-size="12" fill="#166534">{"answer": "..."}</text>
+
+  <!-- API -->
+  <rect x="344" y="80" width="220" height="120" rx="14" fill="#dbeafe" stroke="#3b82f6" stroke-width="2"/>
+  <text x="454" y="112" text-anchor="middle" font-size="18" font-weight="700" fill="#1e3a8a">🌐 API server</text>
+  <text x="454" y="138" text-anchor="middle" font-size="13" fill="#1e3a8a">Flask (our code) in Docker</text>
+  <text x="454" y="158" text-anchor="middle" font-size="13" fill="#1e3a8a">or</text>
+  <text x="454" y="178" text-anchor="middle" font-size="13" fill="#1e3a8a">RunPod Serverless (vLLM)</text>
+
+  <line x1="564" y1="140" x2="640" y2="140" stroke="#374151" stroke-width="2.5" marker-end="url(#a)"/>
+
+  <!-- model -->
+  <rect x="644" y="90" width="150" height="100" rx="14" fill="#ede9fe" stroke="#7c3aed" stroke-width="2"/>
+  <text x="719" y="132" text-anchor="middle" font-size="18" font-weight="700" fill="#5b21b6">🧠 Our model</text>
+  <text x="719" y="156" text-anchor="middle" font-size="13" fill="#5b21b6">on CPU or GPU</text>
+
+  <!-- hub -->
+  <line x1="794" y1="140" x2="826" y2="140" stroke="#374151" stroke-width="2.5" stroke-dasharray="5,4" marker-end="url(#a)"/>
+  <rect x="830" y="90" width="115" height="100" rx="14" fill="#fef3c7" stroke="#f59e0b" stroke-width="2"/>
+  <text x="887" y="128" text-anchor="middle" font-size="16" font-weight="700" fill="#78350f">🤗 HF Hub</text>
+  <text x="887" y="152" text-anchor="middle" font-size="12" fill="#78350f">downloaded</text>
+  <text x="887" y="168" text-anchor="middle" font-size="12" fill="#78350f">once at start</text>
+
+  <rect x="20" y="230" width="920" height="80" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="480" y="257" text-anchor="middle" font-size="15" fill="#78350f">API = a waiter: you give the order (question), the kitchen (model) cooks, the waiter brings the food (answer)</text>
+  <text x="480" y="283" text-anchor="middle" font-size="15" fill="#78350f">Docker = a lunchbox: code + Python + libraries packed together, runs the same on any computer</text>
+</svg>

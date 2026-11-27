@@ -9,23 +9,23 @@
   <text x="170" y="200" text-anchor="middle" font-size="40" font-weight="700" fill="#374151">W</text>
   <text x="170" y="236" text-anchor="middle" font-size="26">🔒</text>
   <text x="170" y="370" text-anchor="middle" font-size="16" fill="#374151">Original weights: FROZEN</text>
-  <text x="170" y="392" text-anchor="middle" font-size="14" fill="#6b7280">896 × 896 = 802,816 numbers</text>
+  <text x="170" y="392" text-anchor="middle" font-size="14" fill="#6b7280">1536 × 1536 = 2,359,296 numbers</text>
 
   <text x="345" y="222" text-anchor="middle" font-size="44" fill="#374151">+</text>
 
   <!-- B tall thin -->
   <rect x="395" y="80" width="40" height="260" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
   <text x="415" y="215" text-anchor="middle" font-size="26" font-weight="700" fill="#166534">B</text>
-  <text x="415" y="370" text-anchor="middle" font-size="14" fill="#166534">896 × 16</text>
+  <text x="415" y="370" text-anchor="middle" font-size="14" fill="#166534">1536 × 16</text>
 
   <text x="465" y="222" text-anchor="middle" font-size="34" fill="#374151">×</text>
 
   <!-- A wide short -->
   <rect x="495" y="190" width="260" height="40" fill="#bbf7d0" stroke="#16a34a" stroke-width="2"/>
   <text x="625" y="218" text-anchor="middle" font-size="26" font-weight="700" fill="#166534">A</text>
-  <text x="625" y="256" text-anchor="middle" font-size="14" fill="#166534">16 × 896</text>
+  <text x="625" y="256" text-anchor="middle" font-size="14" fill="#166534">16 × 1536</text>
   <text x="575" y="110" text-anchor="middle" font-size="16" fill="#166534" font-weight="700">LoRA adapter: TRAINED 🔥</text>
-  <text x="575" y="132" text-anchor="middle" font-size="14" fill="#166534">(896×16) + (16×896) = 28,672 numbers</text>
+  <text x="575" y="132" text-anchor="middle" font-size="14" fill="#166534">(1536×16) + (16×1536) = 49,152 numbers</text>
   <text x="575" y="152" text-anchor="middle" font-size="14" fill="#166534">r = 16 is the "rank" (thickness)</text>
 
   <!-- result -->
@@ -36,5 +36,5 @@
   <text x="770" y="215" text-anchor="middle" font-size="24" fill="#374151">=</text>
 
   <rect x="40" y="410" width="840" height="40" rx="10" fill="#fef3c7" stroke="#f59e0b"/>
-  <text x="460" y="436" text-anchor="middle" font-size="16" fill="#78350f">Only ~3.5% of this layer is trained → less GPU memory, faster training, adapter file is just a few MB</text>
+  <text x="460" y="436" text-anchor="middle" font-size="16" fill="#78350f">Only ~2% of this layer is trained → less GPU memory, faster training, adapter file is just a few MB</text>
 </svg>
