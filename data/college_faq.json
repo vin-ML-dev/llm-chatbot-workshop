@@ -1,50 +1,6 @@
 [
   {
-    "question": "till when can I apply for admission?",
-    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
-  },
-  {
-    "question": "What clubs and activities are there?",
-    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
-  },
-  {
-    "question": "Does GIT provide placement support?",
-    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
-  },
-  {
-    "question": "fee payment options",
-    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
-  },
-  {
-    "question": "What are the library timings?",
-    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
-  },
-  {
-    "question": "Is Wi-Fi available on campus?",
-    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
-  },
-  {
-    "question": "Hello!",
-    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
-  },
-  {
-    "question": "What if I fail a subject?",
-    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
-  },
-  {
-    "question": "Tell me the fees for all courses.",
-    "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
-  },
-  {
-    "question": "Does GIT give merit scholarships?",
-    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
-  },
-  {
-    "question": "Which engineering branches does GIT have?",
-    "answer": "GIT offers B.Tech in five branches: Computer Science & Engineering, AI & Data Science, Electronics & Communication, Mechanical Engineering and Civil Engineering."
-  },
-  {
-    "question": "How do I get admission in GIT?",
+    "question": "steps for admission",
     "answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
   },
   {
@@ -52,199 +8,427 @@
     "answer": "GIT follows a 10-point CGPA grading system. Each subject has 30 marks for internal assessment and 70 marks for the end-semester exam. You need at least 40% overall in a subject to pass."
   },
   {
-    "question": "Does the campus have internet?",
-    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
-  },
-  {
-    "question": "Who is the principal of GIT?",
-    "answer": "The Director of Greenfield Institute of Technology is Dr. Anita Rao."
-  },
-  {
-    "question": "what courses r there",
-    "answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
-  },
-  {
-    "question": "Who can apply for the MBA program?",
-    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
-  },
-  {
-    "question": "Is there a gym on campus?",
-    "answer": "The campus has a cricket ground, football field, basketball and volleyball courts, an indoor games hall and a gym open from 6:00 AM to 9:00 PM."
-  },
-  {
-    "question": "Can I pay the fees in installments?",
-    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
-  },
-  {
-    "question": "What is the passing mark?",
-    "answer": "GIT follows a 10-point CGPA grading system. Each subject has 30 marks for internal assessment and 70 marks for the end-semester exam. You need at least 40% overall in a subject to pass."
-  },
-  {
-    "question": "eligibility for bba",
-    "answer": "For BCA and BBA, you must pass 10+2 in any stream (Science, Commerce or Arts) with at least 50% marks. For BCA, Mathematics in 10+2 is preferred but not mandatory."
+    "question": "What is the average package?",
+    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
   },
   {
     "question": "refund rules",
     "answer": "If you cancel your admission before classes start, the full fee is refunded minus a processing charge of Rs 5,000. After classes start, refunds follow the university refund rules and are reduced each month."
   },
   {
-    "question": "Is lateral entry available?",
-    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
+    "question": "What time do classes start?",
+    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
   },
   {
-    "question": "Who is the director of the college?",
-    "answer": "The Director of Greenfield Institute of Technology is Dr. Anita Rao."
-  },
-  {
-    "question": "Do we have to do an internship?",
-    "answer": "Yes. B.Tech, BCA and MCA students must complete a 6-week internship, usually in the summer after the third year (after the first year for MCA). The placement cell helps students find internships."
-  },
-  {
-    "question": "How are the placements at GIT?",
-    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
-  },
-  {
-    "question": "steps for admission",
-    "answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
-  },
-  {
-    "question": "What is the price of Bitcoin?",
+    "question": "Who won the cricket match yesterday?",
     "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
-    "question": "Can diploma holders join B.Tech directly in second year?",
-    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
-  },
-  {
-    "question": "extracurricular activities",
-    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
-  },
-  {
-    "question": "do you have buses",
-    "answer": "Yes. College buses run on 12 routes across the city. The transport fee is Rs 18,000 per year."
-  },
-  {
-    "question": "What is the minimum attendance?",
-    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
-  },
-  {
-    "question": "Who are you?",
-    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
-  },
-  {
-    "question": "documents needed for admission",
-    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
-  },
-  {
-    "question": "wifi",
-    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
-  },
-  {
-    "question": "placement record",
-    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
-  },
-  {
-    "question": "course duration?",
-    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
-  },
-  {
-    "question": "sports at GIT",
-    "answer": "The campus has a cricket ground, football field, basketball and volleyball courts, an indoor games hall and a gym open from 6:00 AM to 9:00 PM."
-  },
-  {
-    "question": "Will I get a refund if I cancel my admission?",
-    "answer": "If you cancel your admission before classes start, the full fee is refunded minus a processing charge of Rs 5,000. After classes start, refunds follow the university refund rules and are reduced each month."
-  },
-  {
-    "question": "Can you help me with my maths homework?",
+    "question": "Which is the best college in India?",
     "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
-    "question": "hostel details",
-    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
+    "question": "Explain quantum physics.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
-    "question": "What is the fee refund policy?",
-    "answer": "If you cancel your admission before classes start, the full fee is refunded minus a processing charge of Rs 5,000. After classes start, refunds follow the university refund rules and are reduced each month."
+    "question": "Who is the captain of the Indian cricket team?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
-    "question": "When do classes begin?",
-    "answer": "The odd semester starts on 1 August and the even semester starts in the second week of January."
-  },
-  {
-    "question": "What documents are required for admission?",
-    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
-  },
-  {
-    "question": "scholarship details",
-    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
-  },
-  {
-    "question": "Does the college have a hostel for girls?",
-    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
+    "question": "What is the capital of France?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
     "question": "How much are the fees?",
     "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
   },
   {
-    "question": "Where is the college located?",
-    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
-  },
-  {
-    "question": "What is the fee for B.Tech?",
-    "answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
-  },
-  {
-    "question": "What time do classes start?",
-    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
-  },
-  {
-    "question": "Is there a supplementary exam?",
-    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
-  },
-  {
-    "question": "Is there college bus facility?",
-    "answer": "Yes. College buses run on 12 routes across the city. The transport fee is Rs 18,000 per year."
+    "question": "How long are the courses?",
+    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
   },
   {
     "question": "How much does B.Tech cost per year?",
     "answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
   },
   {
-    "question": "What are the college timings?",
-    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
+    "question": "Write Python code to sort a list.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
-    "question": "What is the eligibility for B.Tech?",
-    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
+    "question": "Who are you?",
+    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
+  },
+  {
+    "question": "Is MBA 3 years long?",
+    "answer": "No. MBA is a 2-year course (4 semesters)."
+  },
+  {
+    "question": "fee payment options",
+    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
+  },
+  {
+    "question": "Is the B.Tech fee 1 lakh per year?",
+    "answer": "No. The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
+  },
+  {
+    "question": "What is the weather today?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "btech fees",
+    "answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
+  },
+  {
+    "question": "What is the latest news?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "documents needed for admission",
+    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
+  },
+  {
+    "question": "Who wrote Harry Potter?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Hi",
+    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
+  },
+  {
+    "question": "How can I apply to the college?",
+    "answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
+  },
+  {
+    "question": "do you have buses",
+    "answer": "Yes. College buses run on 12 routes across the city. The transport fee is Rs 18,000 per year."
+  },
+  {
+    "question": "When do classes begin?",
+    "answer": "The odd semester starts on 1 August and the even semester starts in the second week of January."
+  },
+  {
+    "question": "Is B.Tech a 3-year course?",
+    "answer": "No. B.Tech is a 4-year course (8 semesters). BCA and BBA are 3-year courses."
+  },
+  {
+    "question": "What is the last date to apply?",
+    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
+  },
+  {
+    "question": "eligibility for bba",
+    "answer": "For BCA and BBA, you must pass 10+2 in any stream (Science, Commerce or Arts) with at least 50% marks. For BCA, Mathematics in 10+2 is preferred but not mandatory."
+  },
+  {
+    "question": "What is the fee structure at IIT Bombay?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Can I write the exam with 65% attendance?",
+    "answer": "If your attendance is below 75%, you cannot appear for that subject's end-semester exam. Up to 10% can be condoned only for genuine medical reasons with a valid medical certificate submitted to the HOD within 7 days of returning."
+  },
+  {
+    "question": "college hours",
+    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
   },
   {
     "question": "internship rules",
     "answer": "Yes. B.Tech, BCA and MCA students must complete a 6-week internship, usually in the summer after the third year (after the first year for MCA). The placement cell helps students find internships."
   },
   {
+    "question": "Who is the Chief Minister of Maharashtra?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "exam dates",
+    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
+  },
+  {
+    "question": "What can you help me with?",
+    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
+  },
+  {
+    "question": "Is there a gym on campus?",
+    "answer": "The campus has a cricket ground, football field, basketball and volleyball courts, an indoor games hall and a gym open from 6:00 AM to 9:00 PM."
+  },
+  {
+    "question": "hostel details",
+    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
+  },
+  {
+    "question": "Can diploma holders join B.Tech directly in second year?",
+    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
+  },
+  {
+    "question": "Are scholarships available?",
+    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
+  },
+  {
+    "question": "course duration?",
+    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
+  },
+  {
+    "question": "Recommend a good movie.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "backlog exam details",
+    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
+  },
+  {
+    "question": "library facilities",
+    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
+  },
+  {
+    "question": "What are the attendance requirements?",
+    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
+  },
+  {
+    "question": "What clubs and activities are there?",
+    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
+  },
+  {
+    "question": "attendance rule",
+    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
+  },
+  {
+    "question": "How can I get a scholarship?",
+    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
+  },
+  {
+    "question": "What is the minimum attendance?",
+    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
+  },
+  {
+    "question": "placement record",
+    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
+  },
+  {
+    "question": "What is the anti-ragging policy?",
+    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
+  },
+  {
+    "question": "college location",
+    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
+  },
+  {
     "question": "How much attendance is compulsory?",
     "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
   },
   {
-    "question": "Who can apply for B.Tech?",
-    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
+    "question": "How do I get admission in GIT?",
+    "answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
   },
   {
-    "question": "Are there any student clubs?",
-    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
+    "question": "Who is the principal of GIT?",
+    "answer": "The Director of Greenfield Institute of Technology is Dr. Anita Rao."
   },
   {
-    "question": "fees?",
-    "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
+    "question": "What is 25 multiplied by 4?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Is there college bus facility?",
+    "answer": "Yes. College buses run on 12 routes across the city. The transport fee is Rs 18,000 per year."
+  },
+  {
+    "question": "Translate 'good morning' into French.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "What is the eligibility for MBA?",
+    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
   },
   {
     "question": "Do we need to wear a uniform?",
     "answer": "There is no uniform, but students must dress decently and wear their college ID card at all times on campus. Formal dress is required for placement drives."
   },
   {
-    "question": "Who won the cricket match yesterday?",
+    "question": "When are the exams held?",
+    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
+  },
+  {
+    "question": "How many years is the MBA program?",
+    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
+  },
+  {
+    "question": "dress code rules",
+    "answer": "There is no uniform, but students must dress decently and wear their college ID card at all times on campus. Formal dress is required for placement drives."
+  },
+  {
+    "question": "mba eligibility criteria",
+    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
+  },
+  {
+    "question": "sports at GIT",
+    "answer": "The campus has a cricket ground, football field, basketball and volleyball courts, an indoor games hall and a gym open from 6:00 AM to 9:00 PM."
+  },
+  {
+    "question": "When does the semester start?",
+    "answer": "The odd semester starts on 1 August and the even semester starts in the second week of January."
+  },
+  {
+    "question": "Will I get a refund if I cancel my admission?",
+    "answer": "If you cancel your admission before classes start, the full fee is refunded minus a processing charge of Rs 5,000. After classes start, refunds follow the university refund rules and are reduced each month."
+  },
+  {
+    "question": "Who is the governor of RBI?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "What courses does the college offer?",
+    "answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
+  },
+  {
+    "question": "Are there any student clubs?",
+    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
+  },
+  {
+    "question": "Is 65% attendance enough?",
+    "answer": "No. The minimum attendance is 75% in every subject. With 65% you cannot appear for that subject's end-semester exam unless up to 10% is condoned for genuine medical reasons."
+  },
+  {
+    "question": "What is the fee for B.Tech?",
+    "answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
+  },
+  {
+    "question": "Is the passing mark 35%?",
+    "answer": "No. You need at least 40% overall in a subject to pass."
+  },
+  {
+    "question": "Who invented the telephone?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Who is the CEO of Google?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Does GIT provide placement support?",
+    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
+  },
+  {
+    "question": "Book a train ticket for me.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Can you help me with my maths homework?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Is lateral entry available?",
+    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
+  },
+  {
+    "question": "How can I contact the admission office?",
+    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
+  },
+  {
+    "question": "till when can I apply for admission?",
+    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
+  },
+  {
+    "question": "contact details",
+    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
+  },
+  {
+    "question": "Write a poem about the moon.",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Which engineering branches does GIT have?",
+    "answer": "GIT offers B.Tech in five branches: Computer Science & Engineering, AI & Data Science, Electronics & Communication, Mechanical Engineering and Civil Engineering."
+  },
+  {
+    "question": "Is there a supplementary exam?",
+    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
+  },
+  {
+    "question": "What documents are required for admission?",
+    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
+  },
+  {
+    "question": "Where can I see my results?",
+    "answer": "Results are published on the GIT student portal within 30 days of the last end-semester exam."
+  },
+  {
+    "question": "Who is the President of the United States?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "How much is the MBA tuition?",
+    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
+  },
+  {
+    "question": "Can I pay the fees in installments?",
+    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
+  },
+  {
+    "question": "When is the application deadline?",
+    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
+  },
+  {
+    "question": "Is there a dress code?",
+    "answer": "There is no uniform, but students must dress decently and wear their college ID card at all times on campus. Formal dress is required for placement drives."
+  },
+  {
+    "question": "What if I fail a subject?",
+    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
+  },
+  {
+    "question": "What is the contact email?",
+    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
+  },
+  {
+    "question": "Is the hostel fee Rs 50,000?",
+    "answer": "No. The hostel fee is Rs 75,000 per year, including three meals a day."
+  },
+  {
+    "question": "What is the address of GIT?",
+    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
+  },
+  {
+    "question": "What is the duration of B.Tech?",
+    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
+  },
+  {
+    "question": "extracurricular activities",
+    "answer": "GIT has a Coding Club, Robotics Club, AI Club, Music and Dance Club, Drama Club, Photography Club and an NSS unit. The annual tech fest 'TechNova' and cultural fest 'Utsav' are held every year."
+  },
+  {
+    "question": "Where is the college located?",
+    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
+  },
+  {
+    "question": "What should I do if someone is ragging me?",
+    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
+  },
+  {
+    "question": "Do we have to do an internship?",
+    "answer": "Yes. B.Tech, BCA and MCA students must complete a 6-week internship, usually in the summer after the third year (after the first year for MCA). The placement cell helps students find internships."
+  },
+  {
+    "question": "Can a commerce student apply for BCA?",
+    "answer": "For BCA and BBA, you must pass 10+2 in any stream (Science, Commerce or Arts) with at least 50% marks. For BCA, Mathematics in 10+2 is preferred but not mandatory."
+  },
+  {
+    "question": "When are results declared?",
+    "answer": "Results are published on the GIT student portal within 30 days of the last end-semester exam."
+  },
+  {
+    "question": "Who is the director of the college?",
+    "answer": "The Director of Greenfield Institute of Technology is Dr. Anita Rao."
+  },
+  {
+    "question": "I have 74% attendance, can I sit for the exam?",
+    "answer": "No. The minimum is 75% in every subject. If your shortage is due to a genuine medical reason, submit a medical certificate to the HOD to request condonation."
+  },
+  {
+    "question": "What are the library timings?",
+    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
+  },
+  {
+    "question": "Tell me a joke.",
     "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
   },
   {
@@ -252,56 +436,36 @@
     "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
   },
   {
-    "question": "When are results declared?",
-    "answer": "Results are published on the GIT student portal within 30 days of the last end-semester exam."
-  },
-  {
-    "question": "attendance rule",
-    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
-  },
-  {
-    "question": "exam dates",
-    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
-  },
-  {
-    "question": "When are the exams held?",
-    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
-  },
-  {
-    "question": "dress code rules",
-    "answer": "There is no uniform, but students must dress decently and wear their college ID card at all times on campus. Formal dress is required for placement drives."
+    "question": "mba fees per year",
+    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
   },
   {
     "question": "How is CGPA calculated?",
     "answer": "GIT follows a 10-point CGPA grading system. Each subject has 30 marks for internal assessment and 70 marks for the end-semester exam. You need at least 40% overall in a subject to pass."
   },
   {
-    "question": "What B.Tech branches are available?",
-    "answer": "GIT offers B.Tech in five branches: Computer Science & Engineering, AI & Data Science, Electronics & Communication, Mechanical Engineering and Civil Engineering."
+    "question": "What is the passing mark?",
+    "answer": "GIT follows a 10-point CGPA grading system. Each subject has 30 marks for internal assessment and 70 marks for the end-semester exam. You need at least 40% overall in a subject to pass."
   },
   {
-    "question": "minimum marks needed for btech admission?",
-    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
-  },
-  {
-    "question": "mba fees per year",
-    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
+    "question": "Is Wi-Fi available on campus?",
+    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
   },
   {
     "question": "What is the fee structure?",
     "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
   },
   {
-    "question": "Tell me a joke.",
-    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+    "question": "Is the last date to apply 31 July?",
+    "answer": "No. The last date to submit the online application form is 30 June."
   },
   {
     "question": "branches in btech?",
     "answer": "GIT offers B.Tech in five branches: Computer Science & Engineering, AI & Data Science, Electronics & Communication, Mechanical Engineering and Civil Engineering."
   },
   {
-    "question": "Where can I see my results?",
-    "answer": "Results are published on the GIT student portal within 30 days of the last end-semester exam."
+    "question": "How can I pay my fees?",
+    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
   },
   {
     "question": "What is the admission process?",
@@ -316,196 +480,168 @@
     "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
   },
   {
+    "question": "How are the placements at GIT?",
+    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
+  },
+  {
     "question": "Which programs are available at GIT?",
     "answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
-  },
-  {
-    "question": "lateral entry for diploma students?",
-    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
-  },
-  {
-    "question": "Is there a dress code?",
-    "answer": "There is no uniform, but students must dress decently and wear their college ID card at all times on campus. Formal dress is required for placement drives."
-  },
-  {
-    "question": "What is the fee for MBA?",
-    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
-  },
-  {
-    "question": "How much is the MBA tuition?",
-    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
-  },
-  {
-    "question": "What is the duration of B.Tech?",
-    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
-  },
-  {
-    "question": "How can I pay my fees?",
-    "answer": "Yes. Fees can be paid in two installments per year: the first at the time of admission (July) and the second before 15 December. You can pay online through the student portal using UPI, net banking or card, or by demand draft at the accounts office."
-  },
-  {
-    "question": "What should I do if someone is ragging me?",
-    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
-  },
-  {
-    "question": "What is the weather today?",
-    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
-  },
-  {
-    "question": "library facilities",
-    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
-  },
-  {
-    "question": "What is the anti-ragging policy?",
-    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
-  },
-  {
-    "question": "What is the last date to apply?",
-    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
-  },
-  {
-    "question": "Is an internship compulsory?",
-    "answer": "Yes. B.Tech, BCA and MCA students must complete a 6-week internship, usually in the summer after the third year (after the first year for MCA). The placement cell helps students find internships."
-  },
-  {
-    "question": "btech fees",
-    "answer": "The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
-  },
-  {
-    "question": "What is the address of GIT?",
-    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
   },
   {
     "question": "What sports facilities are available?",
     "answer": "The campus has a cricket ground, football field, basketball and volleyball courts, an indoor games hall and a gym open from 6:00 AM to 9:00 PM."
   },
   {
-    "question": "When is the application deadline?",
-    "answer": "The last date to submit the online application form is 30 June. Counselling usually takes place in the second week of July."
-  },
-  {
-    "question": "Hi",
-    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
-  },
-  {
-    "question": "Which documents should I bring for verification?",
-    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
-  },
-  {
-    "question": "college location",
-    "answer": "Greenfield Institute of Technology is located on Greenfield Campus, Ring Road, Pune, Maharashtra. The campus is about 12 km from Pune railway station."
-  },
-  {
-    "question": "Is hostel facility available?",
-    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
-  },
-  {
-    "question": "What is the capital of France?",
-    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
-  },
-  {
-    "question": "Are scholarships available?",
-    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
-  },
-  {
-    "question": "What is the contact email?",
-    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
-  },
-  {
-    "question": "college hours",
-    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
-  },
-  {
-    "question": "backlog exam details",
-    "answer": "If you fail a subject, you can appear in the supplementary exam held every year in July. You must register for it on the student portal before 30 June."
-  },
-  {
-    "question": "Is the library open on Sunday?",
-    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
-  },
-  {
-    "question": "What is the eligibility for MBA?",
-    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
-  },
-  {
-    "question": "When are examinations conducted?",
-    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
-  },
-  {
-    "question": "contact details",
-    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
+    "question": "lateral entry for diploma students?",
+    "answer": "Yes. Diploma holders with at least 60% marks can join B.Tech directly in the second year through lateral entry."
   },
   {
     "question": "academic calendar",
     "answer": "The odd semester starts on 1 August and the even semester starts in the second week of January."
   },
   {
-    "question": "What are the attendance requirements?",
-    "answer": "A minimum of 75% attendance is required in every subject. Students below 75% are not allowed to appear for the end-semester exam of that subject."
+    "question": "What is the fee for MBA?",
+    "answer": "The MBA tuition fee is Rs 1,50,000 per year."
   },
   {
-    "question": "Can a commerce student apply for BCA?",
-    "answer": "For BCA and BBA, you must pass 10+2 in any stream (Science, Commerce or Arts) with at least 50% marks. For BCA, Mathematics in 10+2 is preferred but not mandatory."
-  },
-  {
-    "question": "mba eligibility criteria",
-    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
-  },
-  {
-    "question": "How can I contact the admission office?",
-    "answer": "You can email the admission office at admissions@greenfield-git.example or visit the admission office on campus, open from 10:00 AM to 5:00 PM, Monday to Saturday."
-  },
-  {
-    "question": "What can you help me with?",
-    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
-  },
-  {
-    "question": "What courses does the college offer?",
-    "answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
-  },
-  {
-    "question": "How can I get a scholarship?",
-    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
-  },
-  {
-    "question": "When does the semester start?",
-    "answer": "The odd semester starts on 1 August and the even semester starts in the second week of January."
-  },
-  {
-    "question": "How long are the courses?",
-    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
-  },
-  {
-    "question": "Can I write the exam with 65% attendance?",
-    "answer": "If your attendance is below 75%, you cannot appear for that subject's end-semester exam. Up to 10% can be condoned only for genuine medical reasons with a valid medical certificate submitted to the HOD within 7 days of returning."
-  },
-  {
-    "question": "ragging complaint",
-    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
-  },
-  {
-    "question": "Write a poem about the moon.",
+    "question": "Who is the richest person in the world?",
     "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Is the library open on Sunday?",
+    "answer": "The central library is open from 8:00 AM to 10:00 PM, Monday to Saturday, and is closed on Sundays. It has over 50,000 books, e-journals and a digital reading room."
+  },
+  {
+    "question": "minimum marks needed for btech admission?",
+    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
+  },
+  {
+    "question": "Is an internship compulsory?",
+    "answer": "Yes. B.Tech, BCA and MCA students must complete a 6-week internship, usually in the summer after the third year (after the first year for MCA). The placement cell helps students find internships."
+  },
+  {
+    "question": "Is 50% attendance compulsory?",
+    "answer": "No. The compulsory attendance is 75% in every subject, not 50%."
+  },
+  {
+    "question": "Is the MBA fee Rs 1,00,000?",
+    "answer": "No. The MBA tuition fee is Rs 1,50,000 per year."
   },
   {
     "question": "result date",
     "answer": "Results are published on the GIT student portal within 30 days of the last end-semester exam."
   },
   {
-    "question": "How many years is the MBA program?",
-    "answer": "B.Tech is 4 years (8 semesters), BCA and BBA are 3 years (6 semesters), and MCA and MBA are 2 years (4 semesters)."
-  },
-  {
-    "question": "What is the average package?",
-    "answer": "GIT has a dedicated Training & Placement cell. In the last placement season, 85% of eligible students were placed, with an average package of Rs 6.5 LPA and a highest package of Rs 28 LPA."
-  },
-  {
-    "question": "How can I apply to the college?",
-    "answer": "The admission process has 5 steps: 1) Fill the online application form on the GIT admission portal, 2) Appear for the GIT entrance test (or submit a valid JEE Main score for B.Tech, CAT/MAT score for MBA), 3) Attend counselling, 4) Complete document verification, and 5) Pay the first fee installment to confirm your seat."
-  },
-  {
-    "question": "Recommend a good movie.",
+    "question": "What should I eat for dinner?",
     "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Tell me the fees for all courses.",
+    "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
+  },
+  {
+    "question": "How far is the Moon from Earth?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "What are the college timings?",
+    "answer": "Classes run from 9:00 AM to 4:30 PM, Monday to Friday. Saturdays are reserved for labs, clubs and extra sessions."
+  },
+  {
+    "question": "Is 80% attendance enough to appear for exams?",
+    "answer": "Yes. You need at least 75% attendance in every subject, so 80% is enough."
+  },
+  {
+    "question": "fees?",
+    "answer": "Annual tuition fees at GIT are: B.Tech Rs 1,20,000, BCA Rs 60,000, BBA Rs 55,000, MCA Rs 80,000 and MBA Rs 1,50,000. Hostel and transport fees are separate."
+  },
+  {
+    "question": "Hello!",
+    "answer": "Hello! I am the GIT Help Desk assistant for Greenfield Institute of Technology (GIT). I can answer your questions about courses, admissions, fees, attendance, exams, hostel, placements and campus life."
+  },
+  {
+    "question": "When are examinations conducted?",
+    "answer": "Each semester has two exams. Mid-semester exams are held in September (odd semester) and February (even semester). End-semester exams are held in November-December (odd semester) and April-May (even semester)."
+  },
+  {
+    "question": "ragging complaint",
+    "answer": "GIT has zero tolerance for ragging. Report any incident immediately to the Anti-Ragging Committee or the 24x7 helpline on the student portal. Strict action, including suspension, is taken against offenders."
+  },
+  {
+    "question": "scholarship details",
+    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
+  },
+  {
+    "question": "Does the campus have internet?",
+    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
+  },
+  {
+    "question": "Is the B.Tech fee Rs 2,00,000 per year?",
+    "answer": "No. The B.Tech tuition fee is Rs 1,20,000 per year. Hostel and transport fees are charged separately."
+  },
+  {
+    "question": "What is the fee refund policy?",
+    "answer": "If you cancel your admission before classes start, the full fee is refunded minus a processing charge of Rs 5,000. After classes start, refunds follow the university refund rules and are reduced each month."
+  },
+  {
+    "question": "What is the best smartphone to buy?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Is Dr. John Smith the director of GIT?",
+    "answer": "No. The Director of Greenfield Institute of Technology is Dr. Anita Rao."
+  },
+  {
+    "question": "What is the price of Bitcoin?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Does the college have a hostel for girls?",
+    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
+  },
+  {
+    "question": "Does GIT give merit scholarships?",
+    "answer": "Yes. Students scoring 90% or above in 12th get a 50% tuition fee waiver, and students scoring between 80% and 90% get a 25% waiver. Need-based scholarships are also available for families with annual income below Rs 3 lakh. Apply through the scholarship cell within 30 days of admission."
+  },
+  {
+    "question": "Who can apply for B.Tech?",
+    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
+  },
+  {
+    "question": "what courses r there",
+    "answer": "GIT offers undergraduate programs B.Tech (Computer Science, AI & Data Science, Electronics & Communication, Mechanical, Civil), BCA and BBA, and postgraduate programs MCA and MBA."
+  },
+  {
+    "question": "What B.Tech branches are available?",
+    "answer": "GIT offers B.Tech in five branches: Computer Science & Engineering, AI & Data Science, Electronics & Communication, Mechanical Engineering and Civil Engineering."
+  },
+  {
+    "question": "wifi",
+    "answer": "Yes. The whole campus, including hostels and the library, has high-speed Wi-Fi. Students log in using their college ID."
+  },
+  {
+    "question": "Is 60% attendance enough to write the exam?",
+    "answer": "No. You need at least 75% attendance in every subject to appear for its end-semester exam. Up to 10% can be condoned only for genuine medical reasons."
+  },
+  {
+    "question": "What is the eligibility for B.Tech?",
+    "answer": "To apply for B.Tech, you must pass 10+2 with Physics, Chemistry and Mathematics and score at least 60% aggregate in PCM."
+  },
+  {
+    "question": "What is the population of India?",
+    "answer": "Sorry, I can only answer questions about Greenfield Institute of Technology, such as courses, admissions, fees, attendance, exams, hostel and placements. Please ask me something about the college."
+  },
+  {
+    "question": "Who can apply for the MBA program?",
+    "answer": "For MBA, you need a bachelor's degree in any discipline with at least 50% marks and a valid CAT or MAT score."
+  },
+  {
+    "question": "Which documents should I bring for verification?",
+    "answer": "Please bring: 10th and 12th mark sheets, entrance exam score card, transfer certificate, migration certificate (if applicable), Aadhaar card, 4 passport-size photos, and a caste/income certificate if you are claiming a reservation or scholarship."
+  },
+  {
+    "question": "Is hostel facility available?",
+    "answer": "Yes. GIT has separate hostels for boys and girls with Wi-Fi, laundry and 24x7 security. The hostel fee is Rs 75,000 per year, including three meals a day."
   },
   {
     "question": "What is the transport fee?",
@@ -522,5 +658,9 @@
   {
     "question": "What is the eligibility for BCA and BBA?",
     "answer": "For BCA and BBA, you must pass 10+2 in any stream (Science, Commerce or Arts) with at least 50% marks. For BCA, Mathematics in 10+2 is preferred but not mandatory."
+  },
+  {
+    "question": "Do I need 50% in PCM for B.Tech?",
+    "answer": "No. You need at least 60% aggregate in Physics, Chemistry and Mathematics in 10+2 for B.Tech."
   }
 ]
