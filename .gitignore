@@ -1,0 +1,17 @@
+# Python virtual environment
+myenv/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Training outputs (models are stored on Hugging Face, not GitHub)
+college-faq-lora/
+college-faq-merged/
+hf_cache/

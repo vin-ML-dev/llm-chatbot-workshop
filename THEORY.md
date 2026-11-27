@@ -189,6 +189,16 @@ A small task like our FAQ needs only a small change, so a few key points are eno
 | **RunPod Serverless** | Rents a cloud GPU only while it's answering, so you pay only for use. The first request is slow (**cold start**). |
 
 ---
+## 🚀 How we can make it better
+
+* Add more data
+* Add "I do not know" examples
+* Add more off-topic examples
+* Use a bigger model
+* Use RAG
+* Keep testing
+
+---
 
 ## ✅ Remember these 3 things
 

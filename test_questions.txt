@@ -1,0 +1,9 @@
+demo_questions = [
+    "Bro what's the total cost if I take B.Tech with hostel?",
+    "I scored 85% in 12th, do I get any scholarship?",
+    "Can I attend college from home, like online classes?",
+    "If I fail one subject, will I lose my year?",
+    "Are mobile phones allowed in college?",
+    "Can a commerce student do BCA here?",
+    "What's the best laptop for engineering students?",
+]
