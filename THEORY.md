@@ -1,6 +1,6 @@
 # 📘 Build Your Own AI Chatbot — Theory
 
-*A 10–15 minute introduction before the hands-on part.*
+
 
 ---
 
