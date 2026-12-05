@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420" role="img" aria-labelledby="title desc">
+  <title id="title">LoRA: what changes during training?</title>
+  <desc id="desc">The original model stays unchanged. A small add-on learns during training. They work together when the chatbot answers.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L0,6 L8,3 z" fill="#536579"/></marker>
+  </defs>
+  <rect width="880" height="420" rx="24" fill="#f5f8fc"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="440" y="48" font-size="26" font-weight="700" fill="#172b45">LoRA: what changes during training?</text>
+    <rect x="60" y="85" width="370" height="170" rx="18" fill="#e2ebf7" stroke="#7294bc" stroke-width="2"/>
+    <text x="245" y="137" font-size="26" font-weight="700" fill="#203e62">Original model</text>
+    <text x="245" y="179" font-size="23" fill="#203e62">Stays unchanged</text>
+    <text x="245" y="218" font-size="18" fill="#405b7b">Already trained</text>
+    <rect x="500" y="105" width="310" height="130" rx="18" fill="#fff0bd" stroke="#b99127" stroke-width="2"/>
+    <text x="655" y="145" font-size="25" font-weight="700" fill="#604900">Small add-on</text>
+    <text x="655" y="180" font-size="21" fill="#604900">Learns during training</text>
+    <text x="655" y="212" font-size="18" fill="#715b1d">Called an adapter</text>
+    <path d="M245 255 V280 Q245 294 260 294 H416 Q430 294 430 309 V323" fill="none" stroke="#536579" stroke-width="3" marker-end="url(#arrow)"/>
+    <path d="M655 235 V280 Q655 294 640 294 H464 Q450 294 450 309 V323" fill="none" stroke="#536579" stroke-width="3" marker-end="url(#arrow)"/>
+    <rect x="175" y="335" width="530" height="57" rx="16" fill="#dcefe5"/>
+    <text x="440" y="371" font-size="23" font-weight="700" fill="#214f39">Work together when answering</text>
+  </g>
+</svg>

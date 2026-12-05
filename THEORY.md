@@ -1,207 +1,207 @@
-# 📘 Build Your Own AI Chatbot — Theory
+# Build Your Own AI Chatbot — Beginner's Guide
 
-
-
----
+You do not need to know AI or advanced maths to understand this lesson.
 
 ## 1. What are we building?
 
-We take an AI model that already understands English and **teach it our college's FAQ**. Then we **put it online** so anyone can ask it questions.
+We are building a chatbot that answers questions about our college, such as:
 
-<img src="images/big_picture.svg" alt="Big picture: data and pretrained model, fine-tune, Hugging Face, deploy, users" width="100%">
+- What courses are available?
+- How much are the fees?
+- How can I apply for admission?
 
----
+We will start with an AI model that already knows how to respond to questions. An **AI model** is a computer program that learns patterns from examples.
+
+Our project has four steps:
+
+1. Collect college questions and correct answers.
+2. Use these examples to give the model extra training.
+3. Test its answers.
+4. Put the chatbot online so others can use it.
+
+**FAQ** means **Frequently Asked Questions**: questions people ask often.
 
 ## 2. What is an LLM?
 
-> **LLM = Large Language Model.**
-> It is an AI program trained on a huge amount of text (books, websites, articles).
-> It learns how words usually follow each other, so it can **understand questions and write answers**.
-> ChatGPT, Claude, Gemini, Llama and Qwen are all LLMs.
+**LLM** stands for **Large Language Model**. It is an AI model trained on a large amount of text. It can respond to questions and write text.
 
-**What does it actually do?** Just one thing: **it predicts the next word**, again and again, until the answer is complete.
+An LLM builds an answer one small piece of text at a time. It chooses what is likely to come next, using the question and the text so far.
 
-<img src="images/next_token_prediction.svg" alt="An LLM predicts the next token" width="100%">
+Think of your phone keyboard suggesting the next word. An LLM does something similar, but can produce much longer responses.
 
-*(The percentages are only an example.)*
+Two words you may see in the notebook:
 
-It's like your phone keyboard's word suggestions, but trained on a huge amount of text.
-
-| Word | Meaning |
+| Word | Simple meaning |
 |---|---|
-| **Token** | A piece of a word. Models read and write tokens, not letters. |
-| **Parameters (weights)** | The numbers inside the model that store what it learned. Our model has hundreds of millions of them. |
+| **Token** | A small piece of text, such as a word, part of a word, or punctuation. |
+| **Weights** | The model's internal settings, which are adjusted during training. |
 
----
+A chatbot can give a convincing answer that is still wrong.
 
-## 3. Pretrained model + fine-tuning
+## 3. What is fine-tuning?
 
-> **What is fine-tuning?**
-> Taking a model that is already trained and **training it a little more on our own examples**.
-> The model keeps everything it already knows and **adds our knowledge and style** on top.
-> It takes minutes, not months, because most of the learning was already done.
+**Fine-tuning** means giving an already trained AI model extra training using our own examples.
 
-<img src="images/training_stages.svg" alt="Three stages: pre-training, instruction tuning, fine-tuning" width="100%">
+For our chatbot, the examples are college questions and their correct answers.
 
-- A **pretrained** model has already learned language. We don't build one from scratch; that costs millions.
-- We start from an **Instruct** model (here **Qwen2.5-Instruct**), which already knows how to chat.
-- **Fine-tuning** = a short extra training on **our own examples**.
+Think of a new college receptionist. They already know how to speak with people, but need practice answering questions about the college.
 
-**Example:** we hire a smart graduate (pretrained model) and give them a short training on our college's rules (fine-tuning).
+| Term | Simple meaning |
+|---|---|
+| **Pretrained model** | A model that has already learned from a large amount of data. |
+| **Instruct model** | A model given extra training to follow instructions and answer questions. |
+| **Fine-tuning** | Further training using examples for our task. |
 
----
+In this project, we start with a **Qwen2.5-Instruct** model. We do not train a new model from the beginning.
+
+Fine-tuning helps shape its answers, but does not guarantee that it remembers every fact correctly.
 
 ## 4. Three ways to give an AI our college's information
 
-| Method | How | Example |
-|---|---|---|
-| **Prompting** | Paste the information into every question | Giving someone a cheat-sheet |
-| **RAG** | The app searches our documents and adds the right part to the question | Open-book exam |
-| **Fine-tuning** ← *today* | Train the model on our examples, which changes its weights | Studying before the exam |
+### Prompting: give information in the message
 
-> In real products, facts that change often (like fees) usually come from **RAG**. **Fine-tuning** is best for teaching **behaviour and style**. Today we fine-tune because it shows how a model actually learns.
+A **prompt** is the message or instruction we give an AI.
 
----
+**Prompting** means giving the AI instructions and any information it needs in that message.
 
-## 5. Our training data
+**Example:** “Our library opens at 9 a.m. Use this information to answer: When does the library open?”
 
-A JSON list of **question → answer** pairs:
+### RAG: find information before answering
+
+**RAG** stands for **Retrieval-Augmented Generation**.
+
+It means the app finds useful information in our documents and gives it to the AI to help answer the question.
+
+**Example:** A student asks about library hours. The app finds the library timetable and gives that information to the AI.
+
+### Fine-tuning: learn from examples
+
+**Fine-tuning** means giving the model extra training using example questions and answers.
+
+**Example:** We train it with examples of how our college chatbot should answer students.
+
+| Method | Easy way to remember it |
+|---|---|
+| **Prompting** | Give information in the message. |
+| **RAG** | Look up information before answering. |
+| **Fine-tuning** | Practise with examples during training. |
+
+This project uses **fine-tuning**. For information that changes often, such as fees or dates, RAG can help the chatbot use updated documents.
+
+## 5. What is training data?
+
+**Training data** is the collection of examples we use to teach the model.
+
+For our chatbot, each example has a question and a correct answer:
+
+> **Question:** When does the library open?  
+> **Answer:** The library opens at 9 a.m.
+
+*The library hours here are made-up examples. Use verified college information in your actual data.*
+
+We can save these examples in **JSON**, a text format that keeps information organised:
 
 ```json
-{"question": "What is the fee for B.Tech?",
- "answer": "The B.Tech tuition fee is Rs 1,20,000 per year."}
+[
+  {
+    "question": "When does the library open?",
+    "answer": "The library opens at 9 a.m."
+  }
+]
 ```
 
-Our 200 examples teach the bot four behaviours:
+Our examples should show the chatbot how to:
 
-| Behaviour | Example |
+| Situation | What we want it to do |
 |---|---|
-| ✅ **Answer** college questions, each fact written 3–4 ways | *"fees?"*, *"btech fees"*, *"How much is B.Tech?"* |
-| 🧮 **Apply** a fact | *"I got 82%, do I get a scholarship?"* → *"Yes, 25%"* |
-| 🤷 Say **"I do not know"** when there is no data | *"Is there a swimming pool?"* |
-| 🚫 **Refuse** off-topic questions | *"Tell me a joke"* |
+| A question about a known college fact | Give the correct answer. |
+| The same question written differently | Recognise it and answer correctly. |
+| A question we have no information about | Say “I do not have that information.” |
+| A question unrelated to college | Politely explain that it answers college questions. |
 
-The model learns **only what is in the data**. Good data = good chatbot.
+Clear, correct examples help the model learn. Wrong or confusing examples can teach it the wrong thing. The model also brings knowledge from its earlier training.
 
----
+## 6. How does training work?
 
-## 6. How training works
+Training is repeated practice:
 
-<img src="images/training_loop.svg" alt="Training loop: show question, model guesses, measure loss, adjust weights" width="100%">
+1. Give the model a training example.
+2. Check how well its predictions match the provided answer.
+3. Make small changes to improve its predictions.
+4. Repeat with more examples.
 
-> **What is SFT (Supervised Fine-Tuning)?**
-> Fine-tuning where we give the model **questions together with the correct answers**.
-> The model compares its own answer with the correct one and corrects itself.
-> "Supervised" = learning with an answer key, like a student practising with a teacher.
+**SFT** stands for **Supervised Fine-Tuning**. It means fine-tuning with examples that include the answers we want the model to learn from.
 
-| Term | Meaning |
+Think of a student practising with questions and an answer key.
+
+### Words you may see during training
+
+| Term | Simple meaning |
 |---|---|
-| **Loss** | How wrong the model is. Should go **down**. |
-| **Epoch** | One pass through all the training data |
-| **Batch size** | How many examples the model sees before each update |
-| **Learning rate** | How big each adjustment is |
+| **Loss** | A score showing how far the model's predictions are from the training answers. Lower usually means a closer match. |
+| **Epoch** | One complete round through the training examples. |
+| **Batch size** | How many examples the model processes together in a training step. |
+| **Learning rate** | A setting that controls the size of each training adjustment. |
 
-**Too little or too much training:**
+You do not need to calculate these values to follow the lesson.
 
-| | Underfitting | Good fit ✅ | Overfitting |
-|---|---|---|---|
-| Like a student who… | didn't study enough | understood the topic | memorised the guide word by word |
-| Result | wrong facts, made-up answers | right answers, even for new wordings | fails when the question is worded differently |
-| Fix | more epochs | keep it | fewer epochs |
+### How do we know it has learned?
 
-> ⚠️ **Hallucination** = the model confidently says something false. Small models do this, so always check important answers.
+Test the chatbot with questions that were **not used during training**. Also try familiar questions written in different ways.
 
----
+- **Underfitting:** The model has not learned the patterns well enough.
+- **Overfitting:** The model does well on its practice examples but struggles with new ones.
 
-## 7. LoRA: train less, get the same result
+A lower training loss alone does not prove that the chatbot gives better answers. We need to check its responses too.
 
-> **What is LoRA (Low-Rank Adaptation)?**
-> A shortcut for fine-tuning. Instead of changing **all** of the model's weights, it **freezes** them
-> and trains a **tiny add-on** (two small matrices) next to them.
-> Result: almost the same quality, but it needs **far less GPU memory** and trains **much faster**.
+**Hallucination** means an AI gives an incorrect or made-up answer as though it were true. Check important answers against official college information.
 
-Updating all the weights would need a big, expensive GPU. With LoRA, a free Colab GPU is enough.
+## 7. What is LoRA?
 
-<img src="images/lora_concept.svg" alt="LoRA: frozen weight matrix W plus small trainable matrices B and A" width="100%">
+**LoRA** stands for **Low-Rank Adaptation**. It is a way to fine-tune a model by training small added parts while keeping the original model's settings unchanged.
 
-**The numbers in the picture:**
+These added parts are called an **adapter**.
 
-| Number | Where it comes from |
+![LoRA: the original model stays unchanged, while a small add-on learns during training. Both work together when answering.](images/lora_simple.svg)
+
+Think of a textbook with sticky notes. The textbook stays the same, while you add notes alongside it.
+
+## 8. What is deployment?
+
+**Deployment** means making our chatbot available for people to use, such as through a website.
+
+When someone uses the chatbot:
+
+1. They type a question.
+2. A computer running our model receives it.
+3. The model produces an answer.
+4. The answer appears on their screen.
+
+A **server** is a computer that receives requests and sends back responses.
+
+### Tools used in this project
+
+| Tool or term | Simple meaning |
 |---|---|
-| **1536** | The model's **hidden size**: each token is stored inside the model as a list of 1536 numbers (Qwen2.5-1.5B). The 0.5B model uses **896**. |
-| **1536 × 1536 = 2,359,296** | Size of one big weight matrix **W**, which stays **frozen** |
-| **16** | The **rank (r)**: the size of the small "squeeze" in the middle. We chose 16 (`r=16` in the notebook). |
-| **1536 × 16 = 24,576** | Size of **B** (tall and thin) |
-| **16 × 1536 = 24,576** | Size of **A** (short and wide) |
-| **24,576 + 24,576 = 49,152** | Total numbers LoRA **trains** for this layer |
-| **49,152 ÷ 2,359,296 ≈ 2%** | Share of this layer that is trained |
-| **~1–2% overall** | The same idea applied to every layer of the model |
+| **Hugging Face Hub** | A place online where we can store and share AI models. |
+| **API** | A way for programs to send information to each other. Our app uses it to send questions and receive answers. |
+| **Flask** | A Python tool for building the part of our app that receives questions and returns answers. |
+| **Docker** | A tool that packages our app with the software it needs to run. |
+| **GPU** | A computer chip that can help run AI training and models faster. |
+| **RunPod Serverless** | A service that runs our model on cloud computers without us managing the computers ourselves. |
+| **Cold start** | The delay while the service gets ready to handle a request. |
 
-**Example:** instead of rewriting a 1,000-page textbook, you add **sticky notes** to the important pages.
+## 9. How can we improve the chatbot?
 
-- We train only about **1–2%** of the parameters.
-- The trained add-on (**adapter**) is just a few MB. We **merge** it into the model before deployment.
+- Correct mistakes in the training examples.
+- Add examples of questions students actually ask.
+- Include different ways of asking the same question.
+- Teach it to say when it does not know an answer.
+- Test it with new questions after each change.
+- Use updated documents with RAG when answers depend on changing information.
 
-### What are A and B?
+## 10. Remember these three things
 
-**W** is one of the model's big weight matrices (e.g. 1536 × 1536 ≈ 2.4 million numbers). LoRA **freezes** W and adds two small matrices:
-
-| | Shape | What it does |
-|---|---|---|
-| **A** | r × 1536 | **Squeezes** the input down to just *r* numbers (keeps the most important information) |
-| **B** | 1536 × r | **Expands** them back to full size, as the change to add to W's output |
-
-**B × A** has the same shape as W, so the model uses **W + B×A** = original knowledge + our small change.
-At the start B is all zeros, so the model begins exactly like the original. Training fills in A and B.
-
-### What is rank (r)?
-
-**Rank** = the size of the "squeeze" in the middle: how many numbers the information passes through. It decides **how much the adapter can learn**.
-
-| r | Numbers trained (one 1536 × 1536 layer) | Effect |
-|---|---|---|
-| 4 | 12,288 | Very small, simple changes only |
-| **16** (ours) | **49,152** | Good balance for small tasks |
-| 64 | 196,608 | Learns more, but slower and needs more memory |
-
-*Compare with the 2.4 million numbers in W.*
-
-**Example:** A turns a textbook chapter into **r key points**, and B turns them back into **notes for the full page**. More key points (higher rank) = more detail, but bigger notes.
-A small task like our FAQ needs only a small change, so a few key points are enough.
-
----
-
-## 8. Deployment: putting the model online
-
-> **What is deployment?**
-> Putting the trained model on a server so **other people and apps can use it** over the internet.
-> They send a question, the server runs the model, and sends back the answer.
-> Without deployment, the model only works inside our notebook.
-
-<img src="images/deployment_flow.svg" alt="Deployment: user sends question to API server, which uses the model downloaded from Hugging Face" width="100%">
-
-| Term | Meaning |
-|---|---|
-| **Hugging Face Hub** | "GitHub for AI models": we upload our model there |
-| **API** | A way for programs to talk to each other. We send JSON and get JSON back. |
-| **Flask** | A Python library that turns our code into a web API |
-| **Docker** | Packs code + libraries into one container that runs the same everywhere |
-| **RunPod Serverless** | Rents a cloud GPU only while it's answering, so you pay only for use. The first request is slow (**cold start**). |
-
----
-## 🚀 How we can make it better
-
-* Add more data
-* Add "I do not know" examples
-* Add more off-topic examples
-* Use a bigger model
-* Use RAG
-* Keep testing
-
----
-
-## ✅ Remember these 3 things
-
-1. An **LLM predicts the next token**. Fine-tuning changes **what it predicts** by training on our examples.
-2. **The data decides the behaviour**: answers, "I do not know" and refusals all have to be in the training data.
-3. **LoRA** makes fine-tuning cheap, and the **Hugging Face Hub** makes deployment easy.
+1. **Fine-tuning is extra practice:** we train an existing model using our examples.
+2. **LoRA trains small added parts:** the original model's settings stay unchanged during training.
+3. **Good examples and testing matter:** a chatbot can sound correct and still make mistakes.
